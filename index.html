@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveWala Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page1" class="container">
+        <div class="heart">❤️</div>
+        <h1>Hey there, <br> Will you be my Valentine?</h1>
+        <button class="btn" onclick="nextPage()">YES OF COURSE</button>
+        <button class="btn" id="noBtn" onmouseover="moveNo()">NO THANK YOU</button>
+    </div>
+
+    <div id="page2" class="container hidden">
+        <h1>Yay, you said yes!</h1>
+        <p>I made these for you babe</p>
+        <div class="gift-grid">
+            <div class="gift-box" onclick="showGift('bouquet')">Gift 1</div>
+            <div class="gift-box" onclick="showGift('letter')">Gift 2</div>
+            <div class="gift-box" onclick="showGift('bundle')">Gift 3</div>
+        </div>
+    </div>
+
+    <div id="bouquet" class="container hidden">
+        <h1>For You</h1>
+        <img src="1000282996.png" alt="Us">
+        <p>You will forever be my only option.</p>
+        <button class="btn" onclick="backToGifts('bouquet')">Back</button>
+    </div>
+
+    <div id="letter" class="container hidden">
+        <h1>From my Heart</h1>
+        <p class="letter-text">
+            To the love of my life,<br><br>
+            You make every day so meaningful. I'm so lucky to have you as my Valentine this year. 
+            I love you wholeheartedly and can't wait to continue our journey together.
+        </p>
+        <button class="btn" onclick="backToGifts('letter')">Back</button>
+    </div>
+
+    <div id="bundle" class="container hidden">
+        <h1>Digital Bundle</h1>
+        <img src="1000283021.png" alt="LoveWala Bundle">
+        <p>A special surprise just for you!</p>
+        <button class="btn" onclick="location.reload()">Restart</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
